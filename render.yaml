@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: employee-performance-ai-api
+    env: node
+    rootDir: .
+    buildCommand: npm install --prefix backend
+    startCommand: npm start --prefix backend
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_API_URL
+        value: https://openrouter.ai/api/v1/chat/completions
+      - key: AI_MODEL
+        value: openai/gpt-4o-mini
+      - key: FRONTEND_URL
+        sync: false
+
+  - type: web
+    name: employee-performance-ai-frontend
+    env: static
+    rootDir: .
+    buildCommand: npm install --prefix frontend && npm run build --prefix frontend
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false

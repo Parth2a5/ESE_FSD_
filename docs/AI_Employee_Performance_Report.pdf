@@ -1,0 +1,711 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1994 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+(AI-Based Employee Performance Analytics & Recommendation System) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Course: AI Driven Full Stack Development \(AI308B\)) Tj
+0 -14 Td
+(Semester: B.Tech 4th Semester, Even Semester 2025-26) Tj
+0 -14 Td
+(Stack: MongoDB, Express.js, React, Node.js, OpenRouter/OpenAI-compatible API) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(1. Introduction) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(This project is a full-stack MERN application for HR/Admin users. It stores employee) Tj
+0 -14 Td
+(details, tracks skills and performance metrics, ranks employees, and generates) Tj
+0 -14 Td
+(AI-powered recommendations for promotion, training, and feedback.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(2. Objectives) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Add and manage employee details.) Tj
+0 -14 Td
+(- Track employee skills, performance score, and experience.) Tj
+0 -14 Td
+(- Generate AI recommendations for promotion and training.) Tj
+0 -14 Td
+(- Display employee analytics and ranking.) Tj
+0 -14 Td
+(- Secure APIs using JWT authentication and bcrypt password hashing.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(3. Folder Structure) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(text) Tj
+0 -14 Td
+(ESE/) Tj
+0 -14 Td
+(backend/) Tj
+0 -14 Td
+(src/) Tj
+0 -14 Td
+(config/) Tj
+0 -14 Td
+(controllers/) Tj
+0 -14 Td
+(middleware/) Tj
+0 -14 Td
+(models/) Tj
+0 -14 Td
+(routes/) Tj
+0 -14 Td
+(services/) Tj
+0 -14 Td
+(utils/) Tj
+0 -14 Td
+(validators/) Tj
+0 -14 Td
+(frontend/) Tj
+0 -14 Td
+(src/) Tj
+0 -14 Td
+(components/) Tj
+0 -14 Td
+(docs/) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(4. Database Schema) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Employee Schema) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Fields:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- name: Employee name) Tj
+0 -14 Td
+(- email: Unique email) Tj
+0 -14 Td
+(- department: Department name) Tj
+0 -14 Td
+(- skills: Array of skills) Tj
+0 -14 Td
+(- performanceScore: Number from 0 to 100) Tj
+0 -14 Td
+(- experience: Years of experience) Tj
+0 -14 Td
+0 -14 Td
+(Page 1 of 6) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 2131 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+() Tj
+0 -14 Td
+(User Schema) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Fields:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- name: HR/Admin name) Tj
+0 -14 Td
+(- email: Unique email) Tj
+0 -14 Td
+(- password: bcrypt hashed password) Tj
+0 -14 Td
+(- role: admin or hr) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(5. Backend API Implementation) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Authentication APIs) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Method | Endpoint | Description |) Tj
+0 -14 Td
+(--- | --- | --- |) Tj
+0 -14 Td
+(POST | /api/auth/signup | Register HR/Admin user |) Tj
+0 -14 Td
+(POST | /api/auth/login | Login and generate JWT token |) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Employee APIs) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Method | Endpoint | Description |) Tj
+0 -14 Td
+(--- | --- | --- |) Tj
+0 -14 Td
+(POST | /api/employees | Add employee |) Tj
+0 -14 Td
+(GET | /api/employees | Fetch all employees |) Tj
+0 -14 Td
+(GET | /api/employees/search?department=Development | Search employees |) Tj
+0 -14 Td
+(PATCH | /api/employees/:id | Update employee |) Tj
+0 -14 Td
+(DELETE | /api/employees/:id | Delete employee |) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(AI API) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Method | Endpoint | Description |) Tj
+0 -14 Td
+(--- | --- | --- |) Tj
+0 -14 Td
+(POST | /api/ai/recommend | Generate AI recommendations |) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(All employee and AI APIs are protected using Authorization: Bearer <JWT_TOKEN>.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(5.1 Important Code Snippets) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Employee Model) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(js) Tj
+0 -14 Td
+(const employeeSchema = new mongoose.Schema\({) Tj
+0 -14 Td
+(name: { type: String, required: true, trim: true },) Tj
+0 -14 Td
+(email: { type: String, required: true, unique: true, lowercase: true },) Tj
+0 -14 Td
+(department: { type: String, required: true },) Tj
+0 -14 Td
+(skills: { type: [String], required: true },) Tj
+0 -14 Td
+(performanceScore: { type: Number, required: true, min: 0, max: 100 },) Tj
+0 -14 Td
+(experience: { type: Number, required: true, min: 0 }) Tj
+0 -14 Td
+(}\);) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+0 -14 Td
+(Page 2 of 6) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1835 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+(Protected Employee Routes) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(js) Tj
+0 -14 Td
+(router.use\(protect\);) Tj
+0 -14 Td
+(router.route\('/'\).get\(getEmployees\).post\(addEmployee\);) Tj
+0 -14 Td
+(router.get\('/search', searchEmployees\);) Tj
+0 -14 Td
+(router.route\('/:id'\).patch\(updateEmployee\).delete\(deleteEmployee\);) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(JWT Middleware) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(js) Tj
+0 -14 Td
+(const decoded = jwt.verify\(token, process.env.JWT_SECRET\);) Tj
+0 -14 Td
+(const user = await User.findById\(decoded.id\).select\('-password'\);) Tj
+0 -14 Td
+(req.user = user;) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(AI Service Call) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(js) Tj
+0 -14 Td
+(const response = await fetch\(process.env.AI_API_URL, {) Tj
+0 -14 Td
+(method: 'POST',) Tj
+0 -14 Td
+(headers: {) Tj
+0 -14 Td
+(Authorization: Bearer ${process.env.AI_API_KEY},) Tj
+0 -14 Td
+('Content-Type': 'application/json') Tj
+0 -14 Td
+(},) Tj
+0 -14 Td
+(body: JSON.stringify\({ model, messages, temperature: 0.2 }\)) Tj
+0 -14 Td
+(}\);) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Frontend Axios Integration) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(js) Tj
+0 -14 Td
+(api.interceptors.request.use\(\(config\) => {) Tj
+0 -14 Td
+(const token = localStorage.getItem\('token'\);) Tj
+0 -14 Td
+(if \(token\) config.headers.Authorization = Bearer ${token};) Tj
+0 -14 Td
+(return config;) Tj
+0 -14 Td
+(}\);) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(6. Sample Requests) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Add Employee) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(http) Tj
+0 -14 Td
+(POST /api/employees) Tj
+0 -14 Td
+(Authorization: Bearer <token>) Tj
+0 -14 Td
+(Content-Type: application/json) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(json) Tj
+0 -14 Td
+({) Tj
+0 -14 Td
+0 -14 Td
+(Page 3 of 6) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1885 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+("name": "Aman Verma",) Tj
+0 -14 Td
+("email": "aman@gmail.com",) Tj
+0 -14 Td
+("department": "Development",) Tj
+0 -14 Td
+("skills": ["React", "Node.js", "MongoDB"],) Tj
+0 -14 Td
+("performanceScore": 85,) Tj
+0 -14 Td
+("experience": 3) Tj
+0 -14 Td
+(}) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Expected output:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(json) Tj
+0 -14 Td
+({) Tj
+0 -14 Td
+("success": true,) Tj
+0 -14 Td
+("message": "Employee stored successfully") Tj
+0 -14 Td
+(}) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(AI Recommendation) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(http) Tj
+0 -14 Td
+(POST /api/ai/recommend) Tj
+0 -14 Td
+(Authorization: Bearer <token>) Tj
+0 -14 Td
+(Content-Type: application/json) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(json) Tj
+0 -14 Td
+({}) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Expected output includes employee ranking, promotion recommendation, training) Tj
+0 -14 Td
+(suggestions, and AI feedback.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(7. Frontend Components) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- AuthPage.jsx: Login and signup UI.) Tj
+0 -14 Td
+(- EmployeeForm.jsx: Employee registration and update form.) Tj
+0 -14 Td
+(- SearchFilter.jsx: Department, skill, score, and experience filters.) Tj
+0 -14 Td
+(- EmployeeList.jsx: Ranked employee table with edit and delete actions.) Tj
+0 -14 Td
+(- RecommendationPage.jsx: AI recommendation display.) Tj
+0 -14 Td
+(- StatsBar.jsx: Analytics summary.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(8. AI Integration) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The backend service calls an OpenRouter/OpenAI-compatible chat completions endpoint) Tj
+0 -14 Td
+(using:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- AI_API_KEY) Tj
+0 -14 Td
+(- AI_API_URL) Tj
+0 -14 Td
+(- AI_MODEL) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The AI prompt asks the model to return strict JSON containing:) Tj
+0 -14 Td
+0 -14 Td
+(Page 4 of 6) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 2533 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+() Tj
+0 -14 Td
+(- Promotion recommendation) Tj
+0 -14 Td
+(- Employee rank) Tj
+0 -14 Td
+(- Training suggestions) Tj
+0 -14 Td
+(- Feedback generation) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(If AI_API_KEY is not configured, the backend returns a local rule-based fallback so) Tj
+0 -14 Td
+(the application can still be demonstrated during testing.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(9. Security Implementation) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Passwords are hashed using bcrypt before storage.) Tj
+0 -14 Td
+(- JWT tokens are generated after login/signup.) Tj
+0 -14 Td
+(- Employee and AI routes are protected using middleware.) Tj
+0 -14 Td
+(- Invalid or missing tokens return access denied responses.) Tj
+0 -14 Td
+(- Duplicate emails return validation errors.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(10. Test Cases) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Test Case | Expected Output |) Tj
+0 -14 Td
+(--- | --- |) Tj
+0 -14 Td
+(Insert valid employee | Employee stored successfully |) Tj
+0 -14 Td
+(Duplicate email | Error message |) Tj
+0 -14 Td
+(Missing performance score | Validation error |) Tj
+0 -14 Td
+(Search by department | Filtered employee list |) Tj
+0 -14 Td
+(Valid login | JWT token generated |) Tj
+0 -14 Td
+(Invalid password | Unauthorized error |) Tj
+0 -14 Td
+(Access protected route without token | Access denied |) Tj
+0 -14 Td
+(High performance employee | Promotion suggestion |) Tj
+0 -14 Td
+(Low score employee | Improvement feedback |) Tj
+0 -14 Td
+(Missing skills | Skill enhancement recommendation |) Tj
+0 -14 Td
+(Multiple employees | Ranked recommendations |) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(11. Screenshots To Add) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Add screenshots before PDF submission:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Frontend login/signup page) Tj
+0 -14 Td
+(- Employee registration form) Tj
+0 -14 Td
+(- Employee list and search/filter results) Tj
+0 -14 Td
+(- AI recommendation page) Tj
+0 -14 Td
+(- Postman/Thunder Client signup request) Tj
+0 -14 Td
+(- Postman/Thunder Client login request with JWT token) Tj
+0 -14 Td
+(- Postman/Thunder Client employee CRUD requests) Tj
+0 -14 Td
+(- Postman/Thunder Client AI recommendation request) Tj
+0 -14 Td
+(- MongoDB employee collection documents) Tj
+0 -14 Td
+(- MongoDB user collection showing encrypted password) Tj
+0 -14 Td
+(- Render frontend deployment success) Tj
+0 -14 Td
+(- Render backend deployment success) Tj
+0 -14 Td
+(- Render live endpoint testing) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(12. Deployment Details) Tj
+0 -14 Td
+0 -14 Td
+(Page 5 of 6) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1342 >>
+stream
+BT
+/F1 10 Tf
+54 788 Td
+(AI-Based Employee Performance Analytics Report) Tj
+0 -21 Td
+() Tj
+0 -14 Td
+(Frontend URL: PASTE_RENDER_FRONTEND_URL_HERE) Tj
+0 -14 Td
+(Backend API URL: PASTE_RENDER_BACKEND_URL_HERE) Tj
+0 -14 Td
+(GitHub Repository Link: PASTE_GITHUB_REPOSITORY_LINK_HERE) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Render Environment Variables) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Backend:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(env) Tj
+0 -14 Td
+(MONGODB_URI=<MongoDB Atlas connection string>) Tj
+0 -14 Td
+(JWT_SECRET=<secure secret>) Tj
+0 -14 Td
+(AI_API_KEY=<OpenRouter or OpenAI compatible key>) Tj
+0 -14 Td
+(AI_API_URL=https://openrouter.ai/api/v1/chat/completions) Tj
+0 -14 Td
+(AI_MODEL=openai/gpt-4o-mini) Tj
+0 -14 Td
+(FRONTEND_URL=<frontend render url>) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Frontend:) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(env) Tj
+0 -14 Td
+(VITE_API_URL=<backend render url>/api) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(13. Conclusion) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The application satisfies the required MERN integration by connecting React UI,) Tj
+0 -14 Td
+(Express APIs, MongoDB storage, authentication, and AI-powered HR recommendations. It) Tj
+0 -14 Td
+(supports employee CRUD operations, search and filtering, analytics, ranking, and) Tj
+0 -14 Td
+(secured AI recommendation generation.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+0 -14 Td
+(Page 6 of 6) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 14 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 6 >>
+endobj
+15 0 obj
+<< /Type /Catalog /Pages 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002125 00000 n 
+0000002252 00000 n 
+0000004435 00000 n 
+0000004562 00000 n 
+0000006449 00000 n 
+0000006576 00000 n 
+0000008513 00000 n 
+0000008640 00000 n 
+0000011226 00000 n 
+0000011355 00000 n 
+0000012750 00000 n 
+0000012879 00000 n 
+0000012969 00000 n 
+trailer
+<< /Size 16 /Root 15 0 R >>
+startxref
+13020
+%%EOF
